@@ -13,7 +13,7 @@ DOI: [DOI or pending publication]
 
 The structural data are provided to support the findings of the study and facilitate further structural analysis and research.
 
-Molecular docking was performed using Glide (Schrödinger) with CLK4 as the target protein (PDB ID: 6FYV). Detailed docking procedures and parameters are described in the Materials and Methods section of the associated publication.
+Molecular docking was performed using LeadIT with CLK4 as the target protein (PDB ID: 6FYV). Detailed docking procedures and parameters are described in the Materials and Methods section of the associated publication.
 
 ## Citation
 
